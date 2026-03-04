@@ -94,7 +94,7 @@ async def main():
     await start_schedulers(scheduler, db)
 
     bot = Bot(token=config.bot.token, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
-    dp = Dispatcher()  # storage=storage)
+    dp = Dispatcher(storage=storage)
 
     # подключаем роутеры
     dp.include_routers(admin_router, user_router, *get_dialogs())
