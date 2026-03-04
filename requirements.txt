@@ -1,0 +1,14 @@
+aiogram
+aiogram_dialog
+APScheduler
+asyncpg
+environs
+nats-py
+ormsgpack
+openai
+greenlet
+pydantic
+pydub
+SQLAlchemy
+pytz
+
